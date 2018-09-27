@@ -28,6 +28,7 @@ Escolhi o pox após algumas pesquisas e por ser uma ferramenta desenvolvida em p
 Só com as documentações do Mininet, pox e o artigo, eu não teria conseguido reproduzir o artigo. As pesquisas feitas e os e-mails trocados com alunos da Universidade de Stanford, me ajudaram a tentar ao máximo finalizar o trabalho.
 
 Houve algum desafio que você acertou ou suposições que você precisava fazer?
+
 O artigo original não especificou a configuração experimental usada para gerar a Figura 9. Eles dizem apenas que usaram uma configuração de 686 servidores, mas não especificam o número de switches usados ou o número de portas disponíveis em cada switch. Portanto, só consegui gerar a figura após tentar adivinhar o parâmetro correto ao executar a simulação. Também pesquisei sobre outras reproduções do artigo para entender como identificar o parâmetro utilizado pelos autores.
 
 4.	Qual o resultado que você conseguiu? Correspondeu ao artigo original?
