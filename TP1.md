@@ -1,6 +1,9 @@
 INFO7015 – Tópicos em Redes de Computadores – Trabalho Prático 1
+
 Profa. Dra. Michele Nogueira
+
 Aluna: Carolina Moraes
+
 
 Reprodução dos resultados principais do artigo Jellyfish: Networking Data Centers Randomly.
 
