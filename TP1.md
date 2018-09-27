@@ -39,24 +39,43 @@ Consegui reproduzir a figura 9, próxima ao que foi apresentado no artigo, já a
 Devido ao tempo de pesquisa em cima de entender o MPTCP, não tive a oportunidade de estender os experimentos, apenas gerei vários gráficos até conseguir entender a figura 9.
 
 6.	Instruções explícitas, passo a passo, sobre como instalar e executar sua experiência. Idealmente, outro pesquisador deve ser capaz de instalar e configurar com um único comando, executar o experimento com um único comando e gerar gráficos de saída nítidos.
+
 Toda as simulações foram feitas no Ubuntu 18.04, mas podem ser feitas por ssh em um VM Mininet
+
 Certificar-se de ter o python instalado
+
 Instalar Mininet
 git clone https://github.com/mininet/mininet 
+
 /util/install.sh -a
+
 Instalar o pox
+
 git clone https://github.com/noxrepo/pox
+
 sudo apt-get install python-matplotlib
+
 sudo apt-get install python-networkx
+
 sudo apt install python-pip
+
 sudo apt-get install termcolor
+
 Após todos os passos:
+
 git clone https://github.com/calm11/TP1
+
 cd TP1/pox/ext
+
 ./figura.sh (gera figura9.png)
+
 ./gera_tabela.sh (gera a tabela no terminal)
+
 Referências:
+
 A. Singla, C.Hong, L. Popa and P. B. Godfrey. Jellyfish: Networking Data Centers Randomly. Proceedings of USENIX Symposium on Networked Systems Design and Implementation, 225–238, Presented as part of the 9th USENIX Symposium on Networked Systems Design and Implementation (NSDI 12), San Jose, CA, 2012, USENIX.
+
 https://stackoverflow.com/questions/9020843/how-to-convert-a-mac-number-to-mac-string
+
 https://multipath-tcp.org/pmwiki.php/Users/AptRepository
 
