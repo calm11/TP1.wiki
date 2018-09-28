@@ -70,9 +70,9 @@ git clone https://github.com/calm11/TP1
 
 cd TP1/pox/ext
 
-./figura.sh (gera figura9.png)
+./figura.sh 
 
-./gera_tabela.sh (gera a tabela no terminal)
+./gera_tabela.sh 
 
 Referências:
 
