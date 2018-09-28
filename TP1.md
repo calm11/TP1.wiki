@@ -8,6 +8,7 @@ Aluna: Carolina Moraes
 Reprodução dos resultados principais do artigo Jellyfish: Networking Data Centers Randomly.
 
 Introdução
+
 Este trabalho foi desenvolvido como um preparo para os próximos trabalhos da Disciplina de Gerência de Redes, o problema proposto foi reproduzir a figura 9 e tabela 1 do artigo Jellyfish. Esse que trata sobre uma topologia para organizar redes de data center, propõe uma topologia de grafo aleatório para switches top-of-rack. Os autores mostram que essa abordagem é mais eficiente em termos de custo e pode suportar mais servidores com a mesma quantidade de equipamentos. Além disso, as topologias Jellyfish podem manter a mesma taxa de transferência geral das redes Fat-tree devido ao curto caminho médio entre os nós.
 
 1.	Que problema a Jellyfish estava tentando resolver? Qual era o estado da arte no momento em que o artigo foi publicado?
@@ -17,8 +18,11 @@ O artigo examina as técnicas existentes para conexão de switches top-of-rack e
 2.	Um breve resumo dos métodos e resultados do artigo original (com foco especial na Figura 9 e na Tabela 1).
 
 Métodos: O artigo não descreve especificamente os protocolos de roteamento e transporte utilizados no experimento. Os autores usaram um simulador desenvolvido pelos autores de Multipath TCP para estudar o throughput vs. rank of flow para Jellyfish vs. Fat-tree.
+
 Resultados: Os autores mostram que a Jellyfish supera outras topologias de rede em termos de desempenho, eles também relataram que Jellyfish geralmente tem caminhos menores entre os servidores, o que significa que esta rede aleatória é altamente conectada e eficiente. A estrutura flexível da Jellyfish também permite expansibilidade incremental suave. A idéia deles é que, quando um rack de servidores for adicionado, escolha links aleatórios na rede existente, remova-os e vincule as duas portas recém-liberadas ao novo ToR e repita conforme necessário. Os autores explicam que, como os comprimentos de caminho aumentam lentamente, a largura de banda por servidor permanece alta mesmo depois de grandes expansões. Isso mostra que a expansão é fácil e pode ser feita de forma incremental sem sacrificar a perda significativa de largura de banda para data centers maiores. No geral, os autores descobriram que a Jellyfish teve um desempenho tão bom ou melhor do que uma topologia Fat-tree tradicional em todas as suas diferentes métricas. Essas métricas incluem average path length, average throughput, fairness e number os servers supported, entre outras coisas. Ao mesmo tempo, a Jellyfish oferece muito mais facilidade de expansão, o que, argumentam os autores, a torna uma escolha viável de topologia em data centers reais.
+
 A figura 9 mostra a distribuição do número de caminhos distintos para cada link. O eixo y mostra o número de caminhos distintos nos quais um link está ativo. O eixo x é uma classificação ordenada dos links. O gráfico mostra a distribuição usando três diferentes técnicas de seleção de caminho: 8 caminhos mais curtos, ECMP de 64 vias e ECMP de 8 vias. A figura mostra que k=shortest paths é um algoritmo de roteamento muito melhor para usar em Jellyfish do que ECMP.
+
 A tabela 1 mostra resultados de execução de simulações de pacotes com fat-tree e Jellyfish com os protocolos TCP e MPTCP. A tabela mostra que o uso de k-shortest-paths no TCP com Jellyfish dá a mesma taxa de transferência média que a execução do ECMP em fat-tree. Este é um dado que mostra o quanto a Jellyfish alcança o mesmo desempenho de Fat-tree.
 
 3.	Detalhe sobre sua abordagem para reproduzir a figura. Se você escolheu uma plataforma ou ferramenta específica, explique por que você fez essa escolha. Destaque as vantagens da sua abordagem, bem como quaisquer inconvenientes. 
@@ -36,6 +40,7 @@ O artigo original não especificou a configuração experimental usada para gera
 Consegui reproduzir a figura 9, próxima ao que foi apresentado no artigo, já a tabela 1 não consegui reproduzi-la ao que foi apresentado no artigo, pois tive dificuldade em usar o MPTCP e implementar o Fat-tree, testei várias formas que incorporá-lo ao código mas não obtive sucesso. Então, os resultados não correspondem exatamente ao artigo original.
 
 ![](https://github.com/calm11/TP1/blob/master/pox/ext/figura9.png)
+
 ![](https://github.com/calm11/TP1/blob/master/pox/ext/tabela1.txt)
 
 5.	Você estendeu o experimento de alguma forma? (por exemplo, outra figura do artigo, uma extensão das figuras que você precisa replicar ou um novo experimento.)
