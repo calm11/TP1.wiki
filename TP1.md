@@ -36,6 +36,7 @@ O artigo original não especificou a configuração experimental usada para gera
 Consegui reproduzir a figura 9, próxima ao que foi apresentado no artigo, já a tabela 1 não consegui reproduzi-la ao que foi apresentado no artigo, pois tive dificuldade em usar o MPTCP e implementar o Fat-tree, testei várias formas que incorporá-lo ao código mas não obtive sucesso. Então, os resultados não correspondem exatamente ao artigo original.
 
 ![](https://github.com/calm11/TP1/blob/master/pox/ext/figura9.png)
+![](https://github.com/calm11/TP1/blob/master/pox/ext/tabela1.txt)
 
 5.	Você estendeu o experimento de alguma forma? (por exemplo, outra figura do artigo, uma extensão das figuras que você precisa replicar ou um novo experimento.)
 
