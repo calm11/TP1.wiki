@@ -1,8 +1,8 @@
-INFO7015 – Tópicos em Redes de Computadores – Trabalho Prático 1
+# INFO7015 – Tópicos em Redes de Computadores – Trabalho Prático 1
 
-Profa. Dra. Michele Nogueira
+# Profa. Dra. Michele Nogueira
 
-Aluna: Carolina Moraes
+# Aluna: Carolina Moraes
 
 
 Reprodução dos resultados principais do artigo Jellyfish: Networking Data Centers Randomly.
@@ -37,11 +37,17 @@ O artigo original não especificou a configuração experimental usada para gera
 
 4.	Qual o resultado que você conseguiu? Correspondeu ao artigo original?
 
-Consegui reproduzir a figura 9, próxima ao que foi apresentado no artigo, já a tabela 1 não consegui reproduzi-la ao que foi apresentado no artigo, pois tive dificuldade em usar o MPTCP e implementar o Fat-tree, testei várias formas que incorporá-lo ao código mas não obtive sucesso. Então, os resultados não correspondem exatamente ao artigo original.
+Consegui reproduzir a figura 9(figura9.png), próxima ao que foi apresentado no artigo, já a tabela 1 (tabela1.txt) não consegui reproduzi-la fielmente ao que foi apresentado no artigo, pois tive dificuldade em usar o MPTCP e implementar o Fat-tree, testei várias formas que incorporá-lo ao código mas não obtive sucesso. Então, os resultados não correspondem exatamente ao artigo original.
 
 ![](https://github.com/calm11/TP1/blob/master/pox/ext/figura9.png)
 
 ![](https://github.com/calm11/TP1/blob/master/pox/ext/tabela1.txt)
+
+    |Resultados: Tabela 1 |
+    | Jellyfish | TCP 1 Flow  |  ECMP  | | 61.0%|
+    | Jellyfish | TCP 8 Flows |  ECMP  | | 75.1%|
+    | Jellyfish | TCP 1 Flow  | 8KSHORT| | 41.1%|
+    | Jellyfish | TCP 8 Flows | 8KSHORT| | 92.3%|
 
 5.	Você estendeu o experimento de alguma forma? (por exemplo, outra figura do artigo, uma extensão das figuras que você precisa replicar ou um novo experimento.)
 
